@@ -1,0 +1,325 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{89A620C4-5103-431A-90DA-EB62596FC877}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>HospitalManagementSystemFinal</RootNamespace>
+    <AssemblyName>HospitalManagementSystemFinal</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ApplicationHelper.cs" />
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="M1_Adminform.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="M1_Adminform.Designer.cs">
+      <DependentUpon>M1_Adminform.cs</DependentUpon>
+    </Compile>
+    <Compile Include="M1_LoginForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="M1_LoginForm.Designer.cs">
+      <DependentUpon>M1_LoginForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="M1_ManageBilling.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="M1_ManageBilling.Designer.cs">
+      <DependentUpon>M1_ManageBilling.cs</DependentUpon>
+    </Compile>
+    <Compile Include="M1_ManageDoctor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="M1_ManageDoctor.Designer.cs">
+      <DependentUpon>M1_ManageDoctor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="M1_ManageUserform.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="M1_ManageUserform.Designer.cs">
+      <DependentUpon>M1_ManageUserform.cs</DependentUpon>
+    </Compile>
+    <Compile Include="M1_Patientbill.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="M1_Patientbill.Designer.cs">
+      <DependentUpon>M1_Patientbill.cs</DependentUpon>
+    </Compile>
+    <Compile Include="M1_Receptionist.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="M1_Receptionist.Designer.cs">
+      <DependentUpon>M1_Receptionist.cs</DependentUpon>
+    </Compile>
+    <Compile Include="M1_Registration.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="M1_Registration.Designer.cs">
+      <DependentUpon>M1_Registration.cs</DependentUpon>
+    </Compile>
+    <Compile Include="M2_DoctorAppointment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="M2_DoctorAppointment.Designer.cs">
+      <DependentUpon>M2_DoctorAppointment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="M2_Healthcheckup.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="M2_Healthcheckup.Designer.cs">
+      <DependentUpon>M2_Healthcheckup.cs</DependentUpon>
+    </Compile>
+    <Compile Include="M2_Patientform.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="M2_Patientform.Designer.cs">
+      <DependentUpon>M2_Patientform.cs</DependentUpon>
+    </Compile>
+    <Compile Include="M2_Specialist.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="M2_Specialist.Designer.cs">
+      <DependentUpon>M2_Specialist.cs</DependentUpon>
+    </Compile>
+    <Compile Include="M3_Doctorform.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="M3_Doctorform.Designer.cs">
+      <DependentUpon>M3_Doctorform.cs</DependentUpon>
+    </Compile>
+    <Compile Include="M3_DoctorPrescription.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="M3_DoctorPrescription.Designer.cs">
+      <DependentUpon>M3_DoctorPrescription.cs</DependentUpon>
+    </Compile>
+    <Compile Include="M3_MedicineBill.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="M3_MedicineBill.Designer.cs">
+      <DependentUpon>M3_MedicineBill.cs</DependentUpon>
+    </Compile>
+    <Compile Include="M3_PatientBill.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="M3_PatientBill.Designer.cs">
+      <DependentUpon>M3_PatientBill.cs</DependentUpon>
+    </Compile>
+    <Compile Include="M4_Pharmacist.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="M4_Pharmacist.Designer.cs">
+      <DependentUpon>M4_Pharmacist.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MedicineBillcheck.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MedicineBillcheck.Designer.cs">
+      <DependentUpon>MedicineBillcheck.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MedicineInfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MedicineInfo.Designer.cs">
+      <DependentUpon>MedicineInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PrescribedMedicine.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PrescribedMedicine.Designer.cs">
+      <DependentUpon>PrescribedMedicine.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="M1_Adminform.resx">
+      <DependentUpon>M1_Adminform.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="M1_LoginForm.resx">
+      <DependentUpon>M1_LoginForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="M1_ManageBilling.resx">
+      <DependentUpon>M1_ManageBilling.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="M1_ManageDoctor.resx">
+      <DependentUpon>M1_ManageDoctor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="M1_ManageUserform.resx">
+      <DependentUpon>M1_ManageUserform.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="M1_Patientbill.resx">
+      <DependentUpon>M1_Patientbill.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="M1_Receptionist.resx">
+      <DependentUpon>M1_Receptionist.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="M1_Registration.resx">
+      <DependentUpon>M1_Registration.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="M2_DoctorAppointment.resx">
+      <DependentUpon>M2_DoctorAppointment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="M2_Healthcheckup.resx">
+      <DependentUpon>M2_Healthcheckup.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="M2_Patientform.resx">
+      <DependentUpon>M2_Patientform.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="M2_Specialist.resx">
+      <DependentUpon>M2_Specialist.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="M3_Doctorform.resx">
+      <DependentUpon>M3_Doctorform.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="M3_DoctorPrescription.resx">
+      <DependentUpon>M3_DoctorPrescription.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="M3_MedicineBill.resx">
+      <DependentUpon>M3_MedicineBill.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="M3_PatientBill.resx">
+      <DependentUpon>M3_PatientBill.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="M4_Pharmacist.resx">
+      <DependentUpon>M4_Pharmacist.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MedicineBillcheck.resx">
+      <DependentUpon>MedicineBillcheck.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MedicineInfo.resx">
+      <DependentUpon>MedicineInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PrescribedMedicine.resx">
+      <DependentUpon>PrescribedMedicine.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\add user btn 1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\remove user btn.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\back btn.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\add user btn.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\tg2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\SU %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\user info btn.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\exit btn.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\submit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\SUdd.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\SUdd1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Green Simple Woman Doctor Avatar.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Happy Doctor%27s Day Instagram Post.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Blue and White Flat National Doctor%27s Day Poster.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Blue and White Flat National Doctor%27s Day Poster1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Blue International Doctor%27s Day Flyer.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Violet Modern Illustration Online Doctor Consultation Instagram Post.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Violet Modern Illustration Online Doctor Consultation Instagram Post1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Green Simple Medical Office Instagram Post.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Blue and White Illustrative Medical Service Document.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Blue and White Illustrative Medical Service Document1.jpg" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
